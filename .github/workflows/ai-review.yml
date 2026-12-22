@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   ai-review:
-    uses: cakel/llm-pr-reviewer/.github/workflows/reusable-ai-review.yml@05889de37a4213e5c793b4da8d5376909eb46161  # v1.3.5 (액션까지 SHA 고정)
+    uses: cakel/llm-pr-reviewer/.github/workflows/reusable-ai-review.yml@5e5713a90cfd6c7958d8b321d8ac6e541b03c9d3  # v1.3.6 (액션까지 SHA 고정)
     with:
       runner: '["ubuntu-latest"]'
       review-runner: '["self-hosted", "review"]'
